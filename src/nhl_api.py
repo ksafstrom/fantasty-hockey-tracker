@@ -52,9 +52,9 @@ def clean_name(value):
 
 # Explicit NHL IDs for players with duplicate names.
 PLAYER_ID_OVERRIDES = {
-    "elias pettersson": 8483678,  # Vancouver centerman
+    "elias pettersson": 8480012,
+    "ryan nugent-hopkins": 8476454,
 }
-
 
 
 def resolve_player(name: str):
